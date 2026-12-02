@@ -1,0 +1,414 @@
+/* ---------- Estructura general ---------- */
+.contenedor {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.contenedor-pantalla {
+  position: relative;
+  flex: 1;
+  contain: strict;
+}
+
+/* ---------- Barra inferior ---------- */
+.barra ion-toolbar {
+  --background: #ffffff;
+  --border-color: #e1e3ea;
+  --padding-top: 0;
+  --padding-bottom: 0;
+}
+
+.barra-opciones {
+  display: flex;
+}
+
+.barra-boton {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 8px 0 10px;
+  background: none;
+  border: none;
+  font-size: 0.75rem;
+  color: #6b6f80;
+  cursor: pointer;
+}
+
+.barra-boton.activa {
+  color: var(--ion-color-primary);
+  font-weight: 600;
+}
+
+.barra-icono {
+  position: relative;
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.barra-contador {
+  position: absolute;
+  top: -4px;
+  right: -12px;
+  min-width: 18px;
+  padding: 1px 5px;
+  border-radius: 9px;
+  background: #d32f2f;
+  color: #ffffff;
+  font-size: 0.65rem;
+  font-weight: 700;
+  line-height: 16px;
+}
+
+/* ---------- Tarjetas ---------- */
+.tarjeta {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 14px;
+  box-shadow: 0 1px 3px rgba(20, 24, 60, 0.08);
+}
+
+.tarjeta-titulo {
+  margin: 0 0 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #2a2d3e;
+}
+
+/* ---------- Inicio: resumen ---------- */
+.resumen {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.resumen-tarjeta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: 16px;
+  border: none;
+  border-radius: 14px;
+  color: #ffffff;
+  text-align: left;
+  cursor: pointer;
+}
+
+.resumen-tarjeta ion-icon {
+  font-size: 1.6rem;
+  opacity: 0.9;
+}
+
+.resumen-tarjeta.pendiente {
+  background: linear-gradient(135deg, #3949ab, #5c6bc0);
+}
+
+.resumen-tarjeta.completada {
+  background: linear-gradient(135deg, #1f8a4c, #43a96b);
+}
+
+.resumen-numero {
+  font-size: 2.2rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.resumen-texto {
+  font-size: 0.9rem;
+}
+
+.avance-encabezado {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+}
+
+.avance-barra {
+  height: 10px;
+  border-radius: 5px;
+  background: #e6e8f2;
+  overflow: hidden;
+}
+
+.avance-relleno {
+  height: 100%;
+  border-radius: 5px;
+  background: #1f8a4c;
+  transition: width 0.3s ease;
+}
+
+.avance-detalle {
+  margin: 8px 0 0;
+  font-size: 0.85rem;
+  color: #6b6f80;
+}
+
+.por-tipo {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.por-tipo-fila {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  border-top: 1px solid #eef0f5;
+}
+
+.por-tipo-fila:first-child {
+  border-top: none;
+}
+
+.por-tipo-fila span {
+  flex: 1;
+}
+
+.por-tipo-fila ion-icon {
+  font-size: 1.2rem;
+}
+
+.tipo-trabajo ion-icon { color: var(--color-trabajo); }
+.tipo-casa ion-icon { color: var(--color-casa); }
+.tipo-negocios ion-icon { color: var(--color-negocios); }
+
+.proximas {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.proxima {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 0;
+  background: none;
+  border: none;
+  border-top: 1px solid #eef0f5;
+  text-align: left;
+  color: inherit;
+  cursor: pointer;
+}
+
+.proximas li:first-child .proxima {
+  border-top: none;
+}
+
+.proxima-texto {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.proxima-nombre {
+  font-size: 0.95rem;
+}
+
+.proxima ion-icon {
+  color: #9aa0b4;
+}
+
+.vacio-texto {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #6b6f80;
+}
+
+.boton-principal {
+  margin-top: 6px;
+  --border-radius: 12px;
+  height: 48px;
+}
+
+.firma {
+  margin: 18px 0 4px;
+  text-align: center;
+  font-size: 0.75rem;
+  color: #9aa0b4;
+}
+
+/* ---------- Chip de tipo ---------- */
+.chip-tipo {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 9px;
+  border-radius: 12px;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.chip-trabajo { color: var(--color-trabajo); background: var(--fondo-trabajo); }
+.chip-casa { color: var(--color-casa); background: var(--fondo-casa); }
+.chip-negocios { color: var(--color-negocios); background: var(--fondo-negocios); }
+
+/* ---------- Lista de tareas ---------- */
+.ayuda {
+  margin: 10px 16px 6px;
+  font-size: 0.75rem;
+  color: #8a8fa3;
+  text-align: center;
+}
+
+.lista {
+  background: transparent;
+}
+
+.lista ion-item {
+  --padding-start: 4px;
+}
+
+.boton-check {
+  margin: 0;
+  --padding-start: 10px;
+  --padding-end: 10px;
+  font-size: 1.1rem;
+}
+
+.tarea-contenido {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  padding: 12px 0;
+  min-width: 0;
+  cursor: pointer;
+}
+
+.tarea-nombre {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.tarea-descripcion {
+  width: 100%;
+  font-size: 0.85rem;
+  color: #6b6f80;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tarea-hecha .tarea-nombre {
+  text-decoration: line-through;
+  color: #8a8fa3;
+}
+
+.vacio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 56px 24px;
+  text-align: center;
+  color: #6b6f80;
+}
+
+/* ---------- Formulario ---------- */
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.campo-etiqueta {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.85rem;
+  color: #4a4e60;
+}
+
+.campo-tipo ion-segment {
+  background: #ffffff;
+  border-radius: 12px;
+}
+
+/* ---------- Detalle ---------- */
+.detalle-cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.estado {
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.estado-pendiente { background: #fff3cd; color: #8a5a00; }
+.estado-hecha { background: #e2f4e9; color: #1f8a4c; }
+
+.detalle-titulo {
+  margin: 14px 0 12px;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #1f2233;
+}
+
+.detalle-subtitulo {
+  margin: 0 0 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #8a8fa3;
+}
+
+.detalle-descripcion {
+  margin: 0 0 14px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+.sin-dato {
+  color: #9aa0b4;
+  font-style: italic;
+}
+
+.detalle-fechas {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 12px;
+  margin: 0;
+  padding-top: 12px;
+  border-top: 1px solid #eef0f5;
+  font-size: 0.85rem;
+}
+
+.detalle-fechas dt {
+  color: #8a8fa3;
+}
+
+.detalle-fechas dd {
+  margin: 0;
+}
+
+/* ---------- Filtro de la lista ---------- */
+.filtro ion-segment-button {
+  min-width: 0;
+  --padding-start: 4px;
+  --padding-end: 4px;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.85rem;
+}
+
+/* ---------- Avisos ---------- */
+ion-toast.toast-deshacer {
+  --button-color: #aab4ff;
+}

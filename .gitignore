@@ -1,0 +1,29 @@
+# Dependencias
+node_modules/
+
+# Compilados
+dist/
+*.tsbuildinfo
+
+# Capacitor / Android (archivos generados)
+android/app/build/
+android/build/
+android/.gradle/
+android/.idea/
+android/local.properties
+android/app/src/main/assets/public/
+android/capacitor-cordova-android-plugins/
+*.jks
+*.keystore
+
+# Varios
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# Documentos y ejecutables de entrega (no van al repositorio)
+*.docx
+*.pdf
+*.apk
+*.aab

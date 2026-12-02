@@ -1,0 +1,19 @@
+/* Colores de la app */
+:root {
+  --ion-color-primary: #3949ab;
+  --ion-color-primary-rgb: 57, 73, 171;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #324096;
+  --ion-color-primary-tint: #4d5bb3;
+
+  --ion-background-color: #f4f5fa;
+
+  /* Colores por tipo de tarea */
+  --color-trabajo: #1e63c4;
+  --fondo-trabajo: #e3edfb;
+  --color-casa: #1f8a4c;
+  --fondo-casa: #e2f4e9;
+  --color-negocios: #b8590b;
+  --fondo-negocios: #fcecdc;
+}
